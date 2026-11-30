@@ -1,6 +1,4 @@
 
-package scannercomand;
-
 import java.util.Scanner;//Call library under package name.
 
 public class ScannerComand {

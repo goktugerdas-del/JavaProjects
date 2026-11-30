@@ -1,5 +1,3 @@
-package hello.world.wjava;
-
 public class HelloWorldWJava {
 
     public static void main(String[] args) {

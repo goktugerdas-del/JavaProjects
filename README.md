@@ -1,17 +1,20 @@
 # JavaProjects
 
-Small Java exercises I write while learning the language.
+Small Java exercises I write while learning the language, one folder per project.
 
 ## Contents
 
-| File | Description |
-|------|-------------|
-| `HelloWorldWJava.java` | First program: prints a message to the console |
-| `ScannerComand.java` | Reads a String, an int and a double from the user with `Scanner` |
+| Folder | Description |
+|--------|-------------|
+| [`HelloWorld`](HelloWorld) | First program: prints a message to the console |
+| [`ScannerCommand`](ScannerCommand) | Reads a String, an int and a double from the user with `Scanner` |
 
 ## Run
 
+Go into a project folder, then compile and run it:
+
 ```bash
+cd ScannerCommand
 javac ScannerComand.java
 java ScannerComand
 ```
@@ -20,4 +23,4 @@ Requires JDK 8 or newer.
 
 ## Notes
 
-This repo will grow as I learn more.
+This repo grows as I learn more.
