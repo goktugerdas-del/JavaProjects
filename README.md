@@ -1,6 +1,6 @@
 # JavaProjects
 
-Small Java exercises I write while learning the language, one folder per project.
+Small Java exercises I write while learning the language, one folder per project. Each folder has its own README with a short description and run instructions.
 
 ## Contents
 
@@ -8,16 +8,6 @@ Small Java exercises I write while learning the language, one folder per project
 |--------|-------------|
 | [`HelloWorld`](HelloWorld) | First program: prints a message to the console |
 | [`ScannerCommand`](ScannerCommand) | Reads a String, an int and a double from the user with `Scanner` |
-
-## Run
-
-Go into a project folder, then compile and run it:
-
-```bash
-cd ScannerCommand
-javac ScannerComand.java
-java ScannerComand
-```
 
 Requires JDK 8 or newer.
 
